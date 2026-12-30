@@ -46,6 +46,7 @@
 
 ### 📬 找到我
 
+- 🌐 个人网站：[0xAlei.github.io](https://0xAlei.github.io) — 免费工作流库、文章归档、工具导航
 - 💬 微信公众号搜索：**阿磊的AI工具箱**
 - 🐙 GitHub：[@0xAlei](https://github.com/0xAlei)
 
